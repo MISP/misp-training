@@ -47,6 +47,15 @@ fields, configuration, output envelope, references, failure handling and tests.
   an `attribute` or all results contain a base64 `data` field.
 - For expansion, choose simplified results or `format: misp_standard` deliberately.
   Use real MISP attribute types and object templates.
+- When mapping service results into MISP, use existing object templates first.
+  If a suitable template lacks fields, submit a pull request to extend it in
+  [MISP/misp-objects](https://github.com/MISP/misp-objects).
+- Build MISP objects before adding standalone attributes. Add a standalone
+  attribute only when it cannot be represented in a suitable object.
+- When the service supplies observation timestamps, map them to `first_seen`
+  and `last_seen` on MISP objects and attributes, including attributes within
+  objects, according to what each timestamp describes. Leave an unknown bound
+  unset.
 - Use existing configuration conventions: expansion settings in `config`;
   actions commonly use `params` with module-specific filter/blocking semantics.
   Follow the actual module family and service contract, not this shorthand alone.
@@ -89,6 +98,9 @@ Add tests that can fail if the integration is wrong:
 - Valid single/multiple results and empty results.
 - Missing/malformed input, unsupported types, Unicode and boundary cases.
 - Correct types, object relations, source UUIDs, detection flags and JSON encoding.
+- When applicable, verify that results use the expected object template, contain
+  only necessary standalone attributes, and preserve `first_seen` and `last_seen`
+  on the relevant serialized objects and attributes.
 - Fresh metadata/results across repeated calls; no input mutation.
 - Provider errors, timeouts, rate limits and malformed responses using mocks.
 - For exports: decode the file and inspect its real target format.

@@ -131,14 +131,20 @@
         \item Attributes, objects, an encoded file or action status?
         \item Missing data, empty results and partial failures?
     \end{itemize}
-    \begin{block}{Use existing MISP semantics}
-        Map the provider's response into valid types, object templates
-        and the selected family's contract.
+    \begin{block}{Map service results into MISP}
+        \begin{itemize}
+            \item Reuse existing object templates. Open a pull request in
+                  \href{https://github.com/MISP/misp-objects}{MISP/misp-objects} for missing fields.
+            \item Build objects first. Use standalone attributes only when no suitable object fits.
+            \item Map observation times to \code{first_seen} and \code{last_seen} on objects and attributes.
+        \end{itemize}
     \end{block}
     \note{Request and response mappings belong in the plan.
     Export modules often return base64 data; actions commonly use params and data,
     but these summaries do not replace reading actual contracts.
-    JSON-serializable output can still have the wrong MISP structure.}
+    JSON-serializable output can still have the wrong MISP structure.
+    Check observation times in the serialized objects and attributes, including
+    attributes within objects. Leave an unknown bound unset.}
 \end{frame}
 
 \begin{frame}{Keep provenance and detection intent}

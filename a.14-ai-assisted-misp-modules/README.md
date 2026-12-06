@@ -34,6 +34,16 @@ The brief is a standalone Markdown prompt. It is not automatically installed as
 an agent policy or a replacement for the checkout's own instructions. Preserve
 existing work and follow current project conventions.
 
+When mapping service results into MISP, ask the agent to:
+
+- Reuse existing object templates. If a suitable template lacks fields, submit
+  a pull request to extend it in [MISP/misp-objects](https://github.com/MISP/misp-objects).
+- Build objects first and add standalone attributes only for data that cannot
+  be represented in a suitable object.
+- Map service observation timestamps to `first_seen` and `last_seen` on the
+  relevant MISP objects and attributes, including attributes within objects.
+  Leave an unknown bound unset.
+
 Ask for evidence at each useful checkpoint:
 
 1. Files and official documentation inspected, with the target revision.
