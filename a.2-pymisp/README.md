@@ -12,6 +12,12 @@ after dependencies are installed. Live reads need an API-enabled training
 account; the separate write exercise needs a permitted writer on a disposable
 instance.
 
+For a MISP 3.0 class, pair the exercises with CIRCL's
+[PyMISP chapter](https://circl.lu/doc/misp/pymisp/) and
+[API Advanced trainer materials](https://circl.lu/doc/misp/training-materials/#training-api-advanced).
+The eight offline tests also pass with PyMISP 3.0.0. Server reads and writes in
+the version review below were checked against 2.5.50.
+
 ## Reviewed versions
 
 Checked on **2 November 2026**:
