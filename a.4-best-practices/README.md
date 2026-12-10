@@ -8,6 +8,12 @@ and expected exercise outcomes.
 
 ## Review and scope
 
+For a MISP 3.0 workshop, use CIRCL's
+[Correlation](https://circl.lu/doc/misp/training-materials/#training-correlation)
+and [Retention and Data Archiving](https://circl.lu/doc/misp/training-materials/#training-retention-data-archiving)
+trainer editions to demonstrate how the encoding, access and retention decisions
+show up in a current instance.
+
 Reviewed against the references below on **3 November 2026**. This refresh keeps
 the original course's community-building focus and CIRCL experience, while
 making the operational recommendations concrete:

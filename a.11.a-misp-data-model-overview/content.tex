@@ -15,6 +15,16 @@
   (ShadowAttribute), distinct from analyst data.}
 \end{frame}
 
+\begin{frame}{Read the same value across events in MISP 3.0}
+  \begin{itemize}
+    \item An attribute still records a typed observation in its event.
+    \item MISP 3.0 stores each distinct value once and attributes refer to it.
+    \item Value Intelligence brings together occurrences, sightings, relationships and enrichment visible to the analyst.
+    \item A note about the value itself can attach directly to that value.
+  \end{itemize}
+  \note{Use CIRCL's Data Model and Value Intelligence modules to demonstrate the value page. Two attributes can still have different sources, UUIDs, context and distribution even when they refer to one value. Value-level notes are 3.0 data and do not sync to 2.5. The diagrams in this deck describe the conceptual model and exchange records.}
+\end{frame}
+
 \begin{frame}{An event is a contextual envelope}
   \begingroup\centering\input{diagrams/event-anatomy.tikz}\par\endgroup
   \begin{itemize}

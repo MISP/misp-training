@@ -117,6 +117,8 @@ remain in the archive outside the standard build.
 
 ## Continue with the relevant course
 
+For a MISP 3.0 demonstration, use the [CIRCL classroom slides and trainer notes](https://circl.lu/doc/misp/training-materials/#training-using-the-system).
+
 | Goal | Next course |
 | --- | --- |
 | Work with events and attributes | [MISP usage](../1-misp-usage/) |

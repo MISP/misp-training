@@ -13,6 +13,10 @@ URL/account and checks add/edit/tag/sighting rights. Learners need no site-admin
 access. A separate **Publisher** can demonstrate the publication confirmation
 and cancel it; the default User role in the reference cannot publish.
 
+For MISP 3.0, follow the [current classroom walkthrough](https://circl.lu/doc/misp/training-materials/#training-using-the-system)
+for navigation. Start at **Data points → Events** and use the same expected
+record and audience checks. The click paths below were exercised on 2.5.50.
+
 Install/update object templates by the normal administrator workflow and make
 `domain-ip` available. The reference template is UUID
 `43b3b146-77eb-4931-b4cc-b66c60f28734`, version **11**, with domain and ip relations.

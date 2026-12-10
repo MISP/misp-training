@@ -1,7 +1,7 @@
 # MISP 2.5 administration
 
 A 90–120 minute English workshop on delegated access, sharing policy and observable
-operations. The 32-page deck includes 31 presenter notes, 19 real MISP screenshots,
+operations. The 33-page deck includes 32 presenter notes, 20 real MISP screenshots,
 two editable TikZ diagrams and two practical checkpoints. It uses 16:9 pages to
 keep wide administration tables legible.
 
@@ -10,6 +10,19 @@ keep wide administration tables legible.
 - [Edit the lesson](content.tex), [entry point](slide.tex) or [diagrams](diagrams/README.md).
 - [Screenshot provenance and reproduction](screenshots/README.md).
 - [Historical course](../archive/slide-decks/2-misp-administration-v1/README.md).
+
+## Teach on MISP 3.0
+
+Pair the workshop with the [3.0 navigation guide](https://circl.lu/doc/misp/general-layout/#administration).
+In 3.0, account, role and instance settings are grouped under **Administration**.
+Use **Sync** for sharing groups, remote servers and feeds, and **Logs** for
+application and audit activity available to your role. For peer exercises, use
+the [Synchronization and Sharing trainer materials](https://circl.lu/doc/misp/training-materials/#training-synchronization-sharing)
+and show the Pull or Push rules preview before enabling a transfer.
+
+The course includes a 3.0 Administration menu screenshot from CIRCL. The original
+lab was observed on 2.5.50. For migrations, use the [3.0 recovery rehearsal](lab/operations.md#rehearse-25-to-30)
+and the [official upgrade procedure](https://circl.lu/doc/misp/upgrade-2-5-to-3-0/).
 
 ## Teaching sequence
 
@@ -61,7 +74,7 @@ TEXINPUTS="$(pwd)/../themes//:" pdflatex -interaction=nonstopmode -halt-on-error
 
 For presenter notes, copy `slide.tex` to the ignored `slide_handout.tex` and insert
 `\setbeameroption{show notes on second screen=right}` before `\begin{document}`;
-build it three times in a separate output directory. Each PDF has 32 pages;
+build it three times in a separate output directory. Each PDF has 33 pages;
 the notes version places the notes beside their slide.
 
 Keep the editable diagrams as the teaching source. Re-capture UI views when the

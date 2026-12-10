@@ -1,15 +1,21 @@
 # MISP data model overview
 
-A short introduction to the MISP 2.5 data model for analysts and integrators.
+A short introduction to the MISP data model for analysts and integrators.
 Allow 25–35 minutes, including a five-minute modelling exercise. Basic knowledge
 of threat intelligence is enough. Each content slide has presenter notes,
 including caveats and the exercise answers.
-The deck contains **22 pages**: a cover and 21 content slides, with seven editable
+The deck contains **23 pages**: a cover and 22 content slides, with seven editable
 TikZ diagrams.
 
 [PDF](../complementary/other-slides/a.11.a-misp-data-model-overview.pdf) ·
 [Slide entry point](slide.tex) · [Content and notes](content.tex) ·
 [Full data-model course](../a.11-misp-data-model/) · [Training home](../README.md)
+
+For MISP 3.0, use CIRCL's [Data Model](https://circl.lu/doc/misp/training-materials/#training-data-model)
+and [Value Intelligence](https://circl.lu/doc/misp/training-materials/#training-value-intelligence)
+to connect event-scoped observations with the shared value record. Compare two
+attributes with the same value and ask learners which facts belong to the value
+and which belong to each observation.
 
 ## Review of the earlier overview
 

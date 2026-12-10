@@ -1,5 +1,11 @@
 # Authentic MISP 2.5 administration screenshots
 
+`misp3-administration-menu.png` shows the site administrator menu in 3.0. It is
+an unchanged capture from the [General layout chapter](https://circl.lu/doc/misp/general-layout/#administration)
+of the MISP User Guide by The MISP Project & Contributors, used under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+The remaining captures document the 2.5.50 lab below.
+
 These 19 PNGs were captured directly from a running, disposable **MISP 2.5.50**
 instance on **3 November 2026**. They are browser clips of the default English UI,
 not mockups or reconstructed interfaces. The [manifest](manifest.json) records every

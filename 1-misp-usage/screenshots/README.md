@@ -1,5 +1,11 @@
 # MISP 2.5.50 usage screenshots
 
+`misp3-page-controls.png` shows the 3.0 Events index. It is an unchanged capture
+from the [General layout chapter](https://circl.lu/doc/misp/general-layout/)
+of the MISP User Guide by The MISP Project & Contributors, used under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+The remaining captures document the 2.5.50 lab below.
+
 Captured on **3 November 2026** from a running, disposable local reference.
 These are actual Chromium/Playwright browser captures, cropped to the relevant
 UI. No generated interface, added annotations, retouched labels or composited controls

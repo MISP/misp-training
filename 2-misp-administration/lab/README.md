@@ -5,6 +5,10 @@ the slides, or 25 minutes for the two checkpoints with fixtures prepared. Creden
 are supplied separately through the trainer's approved process; none are provided
 in this repository. Record the actual application/knowledge versions and timezone.
 
+On 3.0, use the [current navigation guide](https://circl.lu/doc/misp/general-layout/#administration)
+to locate each control and repeat the same ordinary-account visibility checks.
+The steps and validation record below describe the 2.5.50 lab.
+
 The [scenario](scenario.json) describes synthetic records without reusable passwords,
 keys or hardcoded database IDs. Resolve IDs after creating records. The
 [reference-validation record](reference-validation.json) reports the checks actually

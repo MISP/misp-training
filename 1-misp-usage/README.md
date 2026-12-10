@@ -4,7 +4,7 @@
 
 [English PDF](../output/1-misp-usage.pdf) · [Español](../output/1-misp-usage_es.pdf) · [Nederlands](../output/1-misp-usage_nl.pdf) · [Lab guide](lab/README.md) · [Screenshot reference](screenshots/README.md) · [Training home](../README.md)
 
-The three editions follow the same **29-page lesson**, with a cover and **28
+The three editions follow the same **30-page lesson**, with a cover and **29
 content slides with localised presenter notes**. Allow 60–75 minutes including
 the checkpoints. Learners should understand the introduction's vocabulary and
 have an authorised training account; a paper walkthrough is also possible.
@@ -14,6 +14,20 @@ have an authorised training account; a paper walkthrough is also possible.
 | English | [slide.tex](slide.tex) | [content.tex](content.tex) |
 | Español | [slide_es.tex](slide_es.tex) | [content_es.tex](content_es.tex) |
 | Nederlands | [slide_nl.tex](slide_nl.tex) | [content_nl.tex](content_nl.tex) |
+
+## Teach on MISP 3.0
+
+Use the [Using the System slides and trainer notes](https://circl.lu/doc/misp/training-materials/#training-using-the-system)
+for the 3.0 click-through. Start at **Data points → Events** to search and create
+events. Open the event overview to check ownership and distribution, then use
+its tabs to inspect attributes, objects, reports and correlations. Use
+[Value Intelligence](https://circl.lu/doc/misp/training-materials/#training-value-intelligence)
+to compare evidence for the same value across events the learner can access.
+
+Each edition includes a screenshot of the 3.0 Events index from the [CIRCL navigation guide](https://circl.lu/doc/misp/general-layout/).
+The existing step-by-step screenshots and [lab](lab/README.md) document MISP
+2.5.50. To teach the same exercise on 3.0, use the expected record as the
+checkpoint and rehearse the controls with the learner's account before class.
 
 ## A practical sequence
 

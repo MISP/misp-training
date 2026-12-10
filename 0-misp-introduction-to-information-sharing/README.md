@@ -126,6 +126,9 @@ produces the English notes handout. For either edition, insert this setup before
 
 ## Continue learning
 
+For the MISP 3.0 sharing interface and rule previews, use CIRCL's
+[Synchronization and Sharing slides and trainer notes](https://circl.lu/doc/misp/training-materials/#training-synchronization-sharing).
+
 | Need | Course |
 | --- | --- |
 | Work with records | [MISP usage](../1-misp-usage/) |

@@ -2,12 +2,22 @@
 
 **Follow a finding from ingestion to operational use, then close the feedback loop.**
 
-This 37-slide course is for analysts, SOC engineers and operators with basic
+This 38-slide course is for analysts, SOC engineers and operators with basic
 MISP knowledge. Allow about 60 minutes for discussion and 20 minutes for the
 exercises. Presenter notes explain contracts, configuration dependencies,
 failure modes and expected exercise outcomes.
 
 [Slide source](slide.tex) · [Presenter notes](content.tex) · [Offline lab](#offline-lab-no-services-required) · [Optional service lab](#optional-service-lab) · [Source audit](#source-audit)
+
+## Teach on MISP 3.0
+
+Use the [API Advanced trainer materials](https://circl.lu/doc/misp/training-materials/#training-api-advanced)
+to demonstrate the MispQL Console and compare the compiled `restSearch` request
+with an existing PyMISP query. Verify the same audience and consumer results on
+3.0. In a mixed-version sync exercise, verify the baseline records at both ends
+and compare a value-level note between two 3.0 peers. The
+[3.0 release notes](https://github.com/MISP/MISP/releases/tag/v3.0.0) describe
+the compatibility boundary.
 
 ## What changed and why
 
