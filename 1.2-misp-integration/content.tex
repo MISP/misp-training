@@ -47,6 +47,15 @@ Update a tool & Its connector or API, with a defined delivery process
 \note{Size the deployment using measured ingest rate, search latency, concurrent users, worker backlog, retention and recovery needs. The old fixed attribute-count threshold is not a sizing rule. Separate staging, analysis and operational consumption when their governance or workload warrants it. Test those boundaries rather than assuming multiple instances provide isolation by themselves.}
 \end{frame}
 
+\begin{frame}{Keep integrations compatible with MISP 3.0}
+\begin{itemize}
+\item Existing REST and PyMISP clients can keep using the compatible API. Retest the queries and payloads your consumer relies on.
+\item The MispQL Console compiles queries to \texttt{restSearch} and runs them with the current account's permissions.
+\item MISP 3.0 can sync with 2.5. New 3.0 data such as notes attached to a value stays between 3.0 peers.
+\end{itemize}
+\note{Use CIRCL's API Advanced and Synchronization and Sharing modules. For a mixed-version practice run, check the records actually received by each peer. The illustrated 2.5 UI and offline fixture do not exercise the 3.0 console.}
+\end{frame}
+
 \begin{frame}{Ingest deliberately and preserve context}
 \centering
 \input{diagrams/data-contract.tikz}

@@ -52,6 +52,22 @@ is not the same evidence as a successful complete restore.
 Knowledge-base refreshes are separate changes: record their revisions, enabled
 content, templates and any migration implications too.
 
+## Rehearse 2.5 to 3.0
+
+Use the [CIRCL upgrade guide](https://circl.lu/doc/misp/upgrade-2-5-to-3-0/) and
+the instructions for your deployment in the [3.0 release notes](https://github.com/MISP/MISP/releases/tag/v3.0.0#upgrading-from-misp-25).
+For an existing MariaDB or MySQL deployment, check PHP 8.3 or later and
+MariaDB 10.11 or MySQL 8.4 or later. Move any CakeResque workers to Supervisor
+before upgrading. Measure migration time and free disk space on the test copy.
+
+The database conversion runs offline and is one-way. Record the time at which
+you stop writers and confirm that the pre-upgrade recovery set restores to the
+matching 2.5 application and dependencies. After the rehearsal, check that
+`migrations_pending` and `migrations_failed` are both zero. Check login, role
+scope, API keys, a bounded background job and representative peer visibility
+before resuming traffic. Where legacy single API keys existed, verify that the
+converted authkeys still work with the intended user and client.
+
 ## Investigate before retrying
 
 | Symptom | First useful evidence |

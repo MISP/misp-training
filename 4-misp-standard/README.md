@@ -11,6 +11,11 @@ and the existing 4:3 aspect ratio.
 
 ## Review scope and findings
 
+For a MISP 3.0 class, pair this specification overview with CIRCL's
+[Data Model](https://circl.lu/doc/misp/training-materials/#training-data-model).
+The software release introduces a shared value record. The revision numbers in
+this deck identify the published exchange specifications reviewed below.
+
 Reviewed on **3 November 2026** against the
 [published standards catalog](https://www.misp-standard.org/standards/), the
 individual published documents, IETF Datatracker and the official

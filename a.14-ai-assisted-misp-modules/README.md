@@ -10,6 +10,13 @@ It includes a reusable prompt, a local MISP-standard reference module, and tests
 
 ## How to use this material
 
+For a MISP 3.0 class, pair the contributor exercise with CIRCL's
+[Curation and Enrichment](https://circl.lu/doc/misp/training-materials/#training-curation-enrichment)
+and [Value Intelligence](https://circl.lu/doc/misp/training-materials/#training-value-intelligence)
+trainer materials. Compare the module's object-and-attribute output with the
+findings an analyst reviews on a value page before adding them to a workspace
+or event. The local exercise checks the module service contract.
+
 | Route | Use |
 | --- | --- |
 | Contributor briefing | Present the slides, then adapt the task fields in [AGENT_BRIEF.md](AGENT_BRIEF.md). |

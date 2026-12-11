@@ -12,12 +12,31 @@ sources for your own workshops.
 
 ## Start here
 
+For **MISP 3.0**, start with the [CIRCL training materials](https://circl.lu/doc/misp/training-materials/).
+They include classroom slides, trainer notes and printable cheat sheets for the current interface.
+The courses below also include versioned walkthroughs for MISP 2.5 installations.
+
 | You want to… | Start with… |
 | --- | --- |
-| Learn the basics | [Short introduction](https://www.misp-project.org/misp-training/0-intro-shorter.pdf) and [MISP usage](https://www.misp-project.org/misp-training/1-misp-usage.pdf) |
+| Learn the basics | [Short introduction](https://www.misp-project.org/misp-training/0-intro-shorter.pdf) and [Using the System on MISP 3.0](https://circl.lu/doc/misp/training-materials/#training-using-the-system) |
 | Prepare a workshop | [Exercises](exercises/), [sample events](training-support/sample-events/README.md), and [trainer checklist](https://www.misp-project.org/misp-training/usage.pdf) |
 | Read the complete training | [Download the combined PDF](https://www.misp-project.org/misp-training/misp-training.pdf) |
 | Create or adapt slides | [MISP theme and template](themes/README.md) |
+
+## Teach with MISP 3.0
+
+| Topic | What to use with a 3.0 class |
+| --- | --- |
+| Introduction and sharing | The [short introduction](0-intro-shorter/README.md) and [information-sharing introduction](0-misp-introduction-to-information-sharing/README.md) teach why to share and how to define an audience. Pair them with CIRCL's [Synchronization and Sharing](https://circl.lu/doc/misp/training-materials/#training-synchronization-sharing) for the current screens. |
+| Analyst workflow | Use [Using the System](https://circl.lu/doc/misp/training-materials/#training-using-the-system) for the rebuilt event page. Extend it with [Pivot Explorer](https://circl.lu/doc/misp/training-materials/#training-pivot-explorer), [Value Intelligence](https://circl.lu/doc/misp/training-materials/#training-value-intelligence) and [Analyst Profiles](https://circl.lu/doc/misp/training-materials/#training-analyst-profiles). The [usage course](1-misp-usage/README.md) identifies which screenshots and lab steps were verified on 2.5. |
+| Administration | Use the [3.0 navigation guide](https://circl.lu/doc/misp/general-layout/#administration), the [administration course's version notes](2-misp-administration/README.md#teach-on-misp-30) and the [2.5 to 3.0 upgrade guide](https://circl.lu/doc/misp/upgrade-2-5-to-3-0/). |
+| Data and standards | Use the [standards deck](4-misp-standard/README.md) for exchange formats and the [data model overview](a.11.a-misp-data-model-overview/README.md) for events, attributes and objects. CIRCL's [Data Model](https://circl.lu/doc/misp/training-materials/#training-data-model) covers the 3.0 entities and value-centric analysis. |
+| Tags, galaxies and templates | Teach classification and reusable structures with CIRCL's [Taxonomy](https://circl.lu/doc/misp/taxonomy/), [Threat Actor Knowledge Base](https://circl.lu/doc/misp/training-materials/#training-threat-actor-knowledge-base) and [MISP Objects](https://circl.lu/doc/misp/misp-objects/) material. In 3.0 these resources are grouped under **Data models**. |
+| Integrations and modules | Use [Integrating MISP](1.2-misp-integration/README.md) and the [module contribution exercise](a.14-ai-assisted-misp-modules/README.md) for integration contracts and mapping. Pair them with CIRCL's [API Advanced](https://circl.lu/doc/misp/training-materials/#training-api-advanced) and [Curation and Enrichment](https://circl.lu/doc/misp/training-materials/#training-curation-enrichment). |
+| Dashboards | Use CIRCL's [Dashboards](https://circl.lu/doc/misp/training-materials/#training-dashboards) for the 3.0 layout and examples. The catalog's dashboard and widget development decks document their 2.5 reference instance. |
+| Operational practice | Pair [MISP best practices](a.4-best-practices/README.md) with CIRCL's [Correlation](https://circl.lu/doc/misp/training-materials/#training-correlation) and [Retention and Data Archiving](https://circl.lu/doc/misp/training-materials/#training-retention-data-archiving). |
+
+See the [MISP 3.0.0 release notes](https://github.com/MISP/MISP/releases/tag/v3.0.0) for changes to the interface, value storage, API and synchronization.
 
 ## Slide catalog
 
